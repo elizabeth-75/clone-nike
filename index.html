@@ -1,0 +1,484 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Nike</title>
+    
+    <!-- font asw -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.2.0/css/all.min.css" integrity="sha512-F/yRpRY8sctKzP7exU5PLGejwg/QtjDX6CIy/41nApe7JqdZgCcCzJTNq9Rcp/XwbeeTGillGevBakruY15pxA==" crossorigin="anonymous" referrerpolicy="no-referrer"/>
+        <!-- tailwind -->
+      <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+
+      <!-- tail flow bite -->
+       <link href="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.css" rel="stylesheet" />
+<script src="https://cdn.jsdelivr.net/npm/flowbite@4.0.1/dist/flowbite.min.js"></script>
+
+</head>
+<body>
+    <!-- navbar -->
+    <section>
+        <div class=" flex justify-end gap-4 p-3 pe-20 bg-gray-100 ">
+          <div>Help</div>
+          <div>|</div>
+          <div>Sign Up</div>
+          <div>|</div>
+          <div>Log In</div>
+        </div>
+    </section>
+
+     <!-- Sticky Navbar -->
+<nav class="sticky top-0 z-50 bg-white shadow">
+
+    <div class="flex justify-between items-center px-12 py-4">
+
+        <!-- Logo -->
+        <img src="https://logospng.org/download/nike/logo-nike-4096.png"
+             class="w-16" alt="Nike">
+
+        <!-- Menu -->
+        <ul class="flex gap-10 font-medium">
+
+            <!-- New & Featured -->
+            <li class="relative group">
+                <a href="#" class="hover:border-b-2 border-black pb-1">
+                    New & Featured
+                </a>
+
+                <!-- Dropdown -->
+                <div class="absolute left-0 top-full hidden group-hover:flex bg-white shadow-xl w-[900px] p-8 gap-16 z-50">
+
+                    <div>
+                        <h3 class="font-semibold mb-4">Featured</h3>
+                        <ul class="space-y-2 text-gray-500">
+                            <li>New Arrivals</li>
+                            <li>Best Sellers</li>
+                            <li>SNKRS Launch</li>
+                            <li>Member Exclusive</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold mb-4">Shop Icons</h3>
+                        <ul class="space-y-2 text-gray-500">
+                            <li>Air Force 1</li>
+                            <li>Air Max</li>
+                            <li>Dunk</li>
+                            <li>Blazer</li>
+                        </ul>
+                    </div>
+
+                    <div>
+                        <h3 class="font-semibold mb-4">Sports</h3>
+                        <ul class="space-y-2 text-gray-500">
+                            <li>Running</li>
+                            <li>Football</li>
+                            <li>Basketball</li>
+                            <li>Training</li>
+                        </ul>
+                    </div>
+
+                </div>
+            </li>
+
+            <li class="relative group">
+    <a href="#" class="hover:border-b-2 border-black pb-1">Men</a>
+
+    <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[950px] p-8 gap-16 shadow-xl z-50">
+
+        <div>
+            <h3 class="font-semibold mb-4">Featured</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>New Arrivals</li>
+                <li>Best Sellers</li>
+                <li>Trending Now</li>
+                <li>Member Exclusives</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Shoes</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Running</li>
+                <li>Lifestyle</li>
+                <li>Basketball</li>
+                <li>Football</li>
+                <li>Gym & Training</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Clothing</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>T-Shirts</li>
+                <li>Shorts</li>
+                <li>Hoodies</li>
+                <li>Jackets</li>
+                <li>Tracksuits</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Accessories</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Bags</li>
+                <li>Socks</li>
+                <li>Caps</li>
+                <li>Bottles</li>
+            </ul>
+        </div>
+
+    </div>
+</li>
+            <li class="relative group">
+    <a href="#">Women</a>
+
+    <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[950px] p-8 gap-16 shadow-xl">
+
+        <div>
+            <h3 class="font-semibold mb-4">Featured</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>New Arrivals</li>
+                <li>Best Sellers</li>
+                <li>Trending</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Shoes</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Running</li>
+                <li>Walking</li>
+                <li>Training</li>
+                <li>Lifestyle</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Clothing</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Sports Bras</li>
+                <li>Leggings</li>
+                <li>Jackets</li>
+                <li>Hoodies</li>
+            </ul>
+        </div>
+
+    </div>
+</li>
+            <li class="relative group">
+    <a href="#">Kids</a>
+
+    <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[900px] p-8 gap-16 shadow-xl">
+
+        <div>
+            <h3 class="font-semibold mb-4">Shop By Age</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Baby (0-3)</li>
+                <li>Little Kids</li>
+                <li>Big Kids</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Shoes</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Running</li>
+                <li>Basketball</li>
+                <li>School</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Clothing</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>T-Shirts</li>
+                <li>Shorts</li>
+                <li>Hoodies</li>
+            </ul>
+        </div>
+
+    </div>
+</li>
+            <li class="relative group">
+    <a href="#">Jordan</a>
+
+    <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[850px] p-8 gap-16 shadow-xl">
+
+        <div>
+            <h3 class="font-semibold mb-4">Featured</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>New Releases</li>
+                <li>Jordan Retro</li>
+                <li>Jordan Essentials</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Men</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Shoes</li>
+                <li>Clothing</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Women</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Shoes</li>
+                <li>Clothing</li>
+            </ul>
+        </div>
+
+    </div>
+</li>
+            <li class="relative group">
+    <a href="#">Sale</a>
+
+    <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[800px] p-8 gap-16 shadow-xl">
+
+        <div>
+            <h3 class="font-semibold mb-4">Shop Sale</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Men's Sale</li>
+                <li>Women's Sale</li>
+                <li>Kids' Sale</li>
+            </ul>
+        </div>
+
+        <div>
+            <h3 class="font-semibold mb-4">Categories</h3>
+            <ul class="space-y-2 text-gray-500">
+                <li>Shoes</li>
+                <li>Clothing</li>
+                <li>Accessories</li>
+            </ul>
+        </div>
+
+    </div>
+</li>
+
+        </ul>
+
+        <!-- Icons -->
+        <div class="flex gap-6 text-xl">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <i class="fa-regular fa-heart"></i>
+            <i class="fa-solid fa-bag-shopping"></i>
+        </div>
+
+    </div>
+
+</nav>
+
+     <!-- offer -->
+      <div class="text-center bg-gray-100 p-3">
+        <h3>Enjoy 10% Off On The Nike App Use:APP10</h3>
+        <h4 class="underline">Download Now T&Cs</h4>
+    </div>
+
+   <!-- banner -->
+    <div class="w-full overflow-x-auto flex snap-x snap-mandatory">
+
+    <div class="min-w-full snap-center">
+        <img src="https://img.buzzfeed.com/buzzfeed-static/complex/images/mpth1cfvsrjjzur2jf7d/brief-history-nike-air-max-series.jpg?output-format=jpg&output-quality=auto"
+             class="w-full h-[650px] object-cover">
+    </div>
+
+    <div class="min-w-full snap-center">
+        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b2e7ea41798249.57b4b1083146b.jpg"
+             class="w-full h-[650px] object-cover">
+    </div>
+
+    <div class="min-w-full snap-center">
+        <img src="https://wallpapers.com/images/file/nike-girl-model-athlete-photograph-eo2hz4vsqhfftdku.jpg"
+             class="w-full h-[650px] object-cover">
+    </div>
+
+</div>
+
+    <!-- trending -->
+     <section>
+        <h2 class="ms-12 text-xl">Trending</h2><br>
+        <div class="grid grid-cols-3 gap-4 ">
+            <div class="bg-[url(https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1133,c_limit/e7071542-393d-46f7-a13a-63e4c858f349/6-comfortable-outfit-tips-for-athletes-by-nike.jpg)] w-100 h-120 bg-contain">
+                <div class="text-md mt-85 text-white ps-5">Retro Running</div>
+                <div class="text-xl text-white ps-5">Built on 2000s Energy</div><br>
+                <div><button class="bg-white text-dark rounded-full p-1 w-19 ms-10">Shop</button></div>
+            </div>
+            
+            <div class="bg-[url(https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_802,c_limit/d1dd21b4-3b82-46b3-aef0-08a704dff2c5/nike-teens-je-plek-voor-de-nieuwste-mode-inspiratie-en-echte-gevoelens.jpg)] w-100 h-120 bg-contain">
+                <div class="text-xl mt-90 text-white ps-5">Looks of Jordan</div><br>
+                <div><button class="bg-white text-dark rounded-full p-1 w-19 ms-10">Shop</button></div>
+            </div>
+
+            <div class="bg-[url(https://static.nike.com/a/images/f_auto,cs_srgb/w_1536,c_limit/5a8b53c9-7447-4ea1-95e3-b871a1030757/nike-training.png)] w-100 h-120 bg-contain">
+                <div class="text-md mt-85 text-white ps-5">Training Essential</div>
+                <div class="text-xl text-white ps-5">Lock it in</div><br>
+                <div><button class="bg-white text-dark rounded-full p-1 w-19 ms-10">Shop</button></div>
+            </div>
+        </div>
+     </section><br><br>
+     
+
+     <!-- Shop by Sport -->
+<section class="px-12 py-10">
+    <h2 class="ms-12 text-xl">Shop by Sport</h2>
+
+    <div class="flex gap-6 overflow-x-auto scroll-smooth">
+
+        <!-- Card 1 -->
+        <div class="min-w-[300px] relative">
+            <img src="https://images-static.nykaa.com/uploads/00f2e82c-93fb-4ab9-9e18-1928705c027f.png?tr=cm-pad_resize,"
+                class="w-[300px] h-[380px] object-cover rounded-xl"
+                alt="Running">
+
+            <button
+                class="absolute bottom-5 left-5 bg-white px-5 py-2 rounded-full font-medium hover:bg-gray-200">
+                Running
+            </button>
+        </div>
+
+        <!-- Card 2 -->
+        <div class="min-w-[300px] relative">
+            <img src="https://images-static.nykaa.com/uploads/8f732d29-caf8-43f7-ad83-d2f475b4281a.png?tr=cm-pad_resize,w-750"
+                class="w-[300px] h-[380px] object-cover rounded-xl"
+                alt="Football">
+
+            <button
+                class="absolute bottom-5 left-5 bg-white px-5 py-2 rounded-full font-medium hover:bg-gray-200">
+                Football
+            </button>
+        </div>
+
+        <!-- Card 3 -->
+        <div class="min-w-[300px] relative">
+            <img src="https://images-static.nykaa.com/uploads/fdec4323-d231-4769-965f-101da3f7c758.png?tr=cm-pad_resize,w-750"
+                class="w-[300px] h-[380px] object-cover rounded-xl"
+                alt="Basketball">
+
+            <button
+                class="absolute bottom-5 left-5 bg-white px-5 py-2 rounded-full font-medium hover:bg-gray-200">
+                Basketball
+            </button>
+        </div>
+
+        <!-- Card 4 -->
+        <div class="min-w-[300px] relative">
+            <img src="https://images-static.nykaa.com/uploads/81a0ab9e-11e7-4293-a234-ef76fafa8878.png?tr=cm-pad_resize,w-750"
+                class="w-[300px] h-[380px] object-cover rounded-xl"
+                alt="Training">
+
+            <button
+                class="absolute bottom-5 left-5 bg-white px-5 py-2 rounded-full font-medium hover:bg-gray-200">
+                Training
+            </button>
+        </div>
+
+        <!-- Card 5 -->
+        <div class="min-w-[300px] relative">
+            <img src="https://images-static.nykaa.com/uploads/818dc2e9-292e-4301-a770-860ba46a5fbe.png?tr=cm-pad_resize"
+                class="w-[300px] h-[380px] object-cover rounded-xl"
+                alt="Tennis">
+
+            <button
+                class="absolute bottom-5 left-5 bg-white px-5 py-2 rounded-full font-medium hover:bg-gray-200">
+                Tennis
+            </button>
+        </div>
+
+    </div>
+</section>
+ 
+
+    <!-- app -->
+     <section class="mt-15">
+        <div class="flex flex-row  justify-center bg-yellow-100">
+            <!-- <img src="https://images-static.nykaa.com/uploads/99731bee-cb3b-402b-8d09-946fcf479fce.png?tr=cm-pad_resize,w-1800" alt=""> -->
+             <div class="bg-white mt-3  mb-3 rounded-xl">
+                <img src="https://static.vecteezy.com/system/resources/previews/010/994/232/non_2x/nike-logo-black-clothes-design-icon-abstract-football-illustration-with-white-background-free-vector.jpg" alt="" width="90px" height="50px">
+             </div>
+             <h1 class="p-10 text-3xl font-bold">IT'S BETTER ON THE NIKE APP</h1>
+             <div class=" mt-5">
+                <img src="https://img.freepik.com/premium-vector/qr-code-vector-icon_389832-989.jpg?w=2000" alt=""  width="80px" >
+             </div>
+        </div>
+     </section><br>
+
+    
+    <!-- spotlight -->
+     <section mt-25>
+        <div class="text-center">
+            <h1 class="font-bold text-4xl tracking-2">SPOTLIGHT</h1>
+            <h4 class="mb-15">Classic silhouettes an cutting-edge innovation to build your game from the ground up</h4><br><br>
+            <div class="flex flex-row  justify-center">
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/523fa7b3-4df1-48a9-a063-660c29b4f148.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div>
+                    <img src="https://images-static.nykaa.com/uploads/bb80eaf9-d414-4dca-9315-1ff716f467fa.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/e6c8c965-c15d-4772-a68c-03d7a04d045b.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/46915e13-aa09-4b59-a783-4a690cd11079.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/8c6ae0f4-39cc-42ba-a678-79d9507553e3.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/cd899b61-5498-4e3b-991d-5269ea90dd34.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/7bf2a423-acf8-4ce8-b78d-d939e7bdba0c.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/f5c3eedc-ade8-4f26-abdb-28acc98c8a61.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                
+            </div>
+            <div class="flex flex-row  justify-center">
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/cc13d62e-2f95-4f5e-9b60-a961c46b4f50.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div>
+                    <img src="https://images-static.nykaa.com/uploads/e47105d2-8a83-402c-b171-aceb6365c204.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/1a1e3aa6-6cc2-439b-9fd2-c5f20d77f226.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/625a7b63-0049-486c-8fd4-aa037d0e3925.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/b42aaf4c-ddfe-424b-b3c7-a30541cd8034.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/a2ac4a6e-ebe1-4076-90b7-48a670a547ef.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/65474866-0970-455a-9a99-ccf8137938f7.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                <div >
+                    <img src="https://images-static.nykaa.com/uploads/49674451-26bb-4906-a31d-55cf0a544a58.png?tr=cm-pad_resize,w-100" alt="">
+                </div>
+                
+            </div>
+
+        </div>
+     </section><br><br><br>
+
+
+    <!-- footer -->
+     <footer>
+        <hr><br>
+        <div class="flex flex-row gap-8 ms-20 p-10">
+            <h4>@2026 Nike,Inc. All rights reserved</h4>
+            <h4>Terms of Use</h4>
+            <h4>Nike Privacy Policy</h4>
+            <h4>Store Claim Policy</h4>
+        </div>
+     </footer>
+</body>
+</html>
