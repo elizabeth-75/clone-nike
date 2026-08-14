@@ -18,12 +18,15 @@
 <body>
     <!-- navbar -->
     <section>
-        <div class=" flex justify-end gap-4 p-3 pe-20 bg-gray-100 ">
+        <div class=" flex justify-end gap-4 p-3 pe-10 bg-gray-100  text-sm">
+             
+          <div>Find a Store</div>
+          <div>|</div>
           <div>Help</div>
           <div>|</div>
-          <div>Sign Up</div>
+          <div>Join Us</div>
           <div>|</div>
-          <div>Log In</div>
+          <div>Sign In</div>
         </div>
     </section>
 
@@ -201,7 +204,7 @@
     </div>
 </li>
             <li class="relative group">
-    <a href="#">Jordan</a>
+    <a href="#">Nike Football</a>
 
     <div class="absolute left-0 top-full hidden group-hover:flex bg-white w-[850px] p-8 gap-16 shadow-xl">
 
@@ -256,13 +259,14 @@
         </div>
 
     </div>
+    
 </li>
-
+<a href="">SNKRS</a>
         </ul>
 
         <!-- Icons -->
         <div class="flex gap-6 text-xl">
-            <i class="fa-solid fa-magnifying-glass"></i>
+            <!-- <div class="rounded-xl"><input type="text" placeholder="Search" size="8"></div> -->
             <i class="fa-regular fa-heart"></i>
             <i class="fa-solid fa-bag-shopping"></i>
         </div>
@@ -273,33 +277,54 @@
 
      <!-- offer -->
       <div class="text-center bg-gray-100 p-3">
-        <h3>Enjoy 10% Off On The Nike App Use:APP10</h3>
-        <h4 class="underline">Download Now T&Cs</h4>
+        <h3>Free Standard Delivery & 30-Day Free Returns</h3>
+        <h4 class="font-bold text-sm">Join Now View Details</h4>
     </div>
 
    <!-- banner -->
-    <div class="w-full overflow-x-auto flex snap-x snap-mandatory">
-
-    <div class="min-w-full snap-center">
-        <img src="https://img.buzzfeed.com/buzzfeed-static/complex/images/mpth1cfvsrjjzur2jf7d/brief-history-nike-air-max-series.jpg?output-format=jpg&output-quality=auto"
-             class="w-full h-[650px] object-cover">
+<div id="animation-carousel" class="relative w-full" data-carousel="static">
+    <!-- Carousel wrapper -->
+    <div class="relative  overflow-hidden rounded-base md:h-156">
+         <!-- Item 1 -->
+        <div class="hidden duration-200 ease-linear" data-carousel-item>
+            <img src="https://img.buzzfeed.com/buzzfeed-static/complex/images/mpth1cfvsrjjzur2jf7d/brief-history-nike-air-max-series.jpg?output-format=jpg&output-quality=auto" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 2 -->
+        <div class="hidden duration-200 ease-linear" data-carousel-item>
+            <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b2e7ea41798249.57b4b1083146b.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 3 -->
+        <div class="hidden duration-200 ease-linear" data-carousel-item="active">
+            <img src="https://wallpapers.com/images/file/nike-girl-model-athlete-photograph-eo2hz4vsqhfftdku.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 4 -->
+        <div class="hidden duration-200 ease-linear" data-carousel-item>
+            <img src="https://mir-s3-cdn-cf.behance.net/projects/808/e0be1c224710491.Y3JvcCwxMDgwLDg0NCwwLDExNw.png" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
+        <!-- Item 5 -->
+        <div class="hidden duration-200 ease-linear" data-carousel-item>
+            <img src="https://static.nike.com/a/images/w_2880,h_1410,c_fill,f_auto/c7527e63-a55c-47b7-a07c-b979bf41af13/image.jpg" class="absolute block w-full -translate-x-1/2 -translate-y-1/2 top-1/2 left-1/2" alt="...">
+        </div>
     </div>
+    <!-- Slider controls -->
+    <button type="button" class="absolute top-0 start-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-prev>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m15 19-7-7 7-7"/></svg>
+            <span class="sr-only">Previous</span>
+        </span>
+    </button>
+    <button type="button" class="absolute top-0 end-0 z-30 flex items-center justify-center h-full px-4 cursor-pointer group focus:outline-none" data-carousel-next>
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-base bg-white/30 dark:bg-gray-800/30 group-hover:bg-white/50 dark:group-hover:bg-gray-800/60 group-focus:ring-4 group-focus:ring-white dark:group-focus:ring-gray-800/70 group-focus:outline-none">
+            <svg class="w-5 h-5 text-white rtl:rotate-180" aria-hidden="true" xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="none" viewBox="0 0 24 24"><path stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="m9 5 7 7-7 7"/></svg>
+            <span class="sr-only">Next</span>
+        </span>
+    </button>
+</div><br>
 
-    <div class="min-w-full snap-center">
-        <img src="https://mir-s3-cdn-cf.behance.net/project_modules/max_1200/b2e7ea41798249.57b4b1083146b.jpg"
-             class="w-full h-[650px] object-cover">
-    </div>
-
-    <div class="min-w-full snap-center">
-        <img src="https://wallpapers.com/images/file/nike-girl-model-athlete-photograph-eo2hz4vsqhfftdku.jpg"
-             class="w-full h-[650px] object-cover">
-    </div>
-
-</div>
 
     <!-- trending -->
      <section>
-        <h2 class="ms-12 text-xl">Trending</h2><br>
+        <h2 class="ms-12 text-xl font-semibold">Trending</h2><br>
         <div class="grid grid-cols-3 gap-4 ">
             <div class="bg-[url(https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/h_1133,c_limit/e7071542-393d-46f7-a13a-63e4c858f349/6-comfortable-outfit-tips-for-athletes-by-nike.jpg)] w-100 h-120 bg-contain">
                 <div class="text-md mt-85 text-white ps-5">Retro Running</div>
@@ -319,18 +344,36 @@
             </div>
         </div>
      </section><br><br>
+
+
+    <!-- Featured -->
+     <section>
+        <h2 class="ms-12 text-xl font-semibold">Featured</h2><br>
+        <div class="grid grid-cols-2  ">
+            <div class="bg-[url(https://static.nike.com/a/images/w_2880,h_1410,c_fill,f_auto/c1c64ed0-28ed-4072-9340-cd83cc08b339/image.jpg)] w-160 h-150 bg-cover bg-center">
+                <div class="text-md mt-120 text-white ps-5">Retro Running</div>
+                <div class="text-xl text-white ps-5">Built on 2000s Energy</div><br>
+                <div><button class="bg-white text-dark rounded-full p-1 w-19 ms-10">Shop</button></div>
+            </div>
+            
+            <div class="bg-[url(https://static.nike.com/a/images/f_auto/dpr_1.0,cs_srgb/w_1824,c_limit/33d3bb6b-48ef-4af6-bdc7-c5d0efb2e391/6-comfortable-outfit-tips-for-athletes-by-nike.jpg)] w-160 h-150 bg-cover bg-center">
+                <div class="text-xl mt-120 text-white ps-5">Looks of Jordan</div><br>
+                <div><button class="bg-white text-dark rounded-full p-1 w-19 ms-10">Shop</button></div>
+            </div>
+        </div>
+     </section><br><br>
      
 
      <!-- Shop by Sport -->
 <section class="px-12 py-10">
-    <h2 class="ms-12 text-xl">Shop by Sport</h2>
+    <h2 class="ms-1 text-xl pb-5 font-semibold">Shop by Sport</h2>
 
     <div class="flex gap-6 overflow-x-auto scroll-smooth">
 
         <!-- Card 1 -->
         <div class="min-w-[300px] relative">
             <img src="https://images-static.nykaa.com/uploads/00f2e82c-93fb-4ab9-9e18-1928705c027f.png?tr=cm-pad_resize,"
-                class="w-[300px] h-[380px] object-cover rounded-xl"
+                class="w-[300px] h-[380px] object-cover "
                 alt="Running">
 
             <button
@@ -342,7 +385,7 @@
         <!-- Card 2 -->
         <div class="min-w-[300px] relative">
             <img src="https://images-static.nykaa.com/uploads/8f732d29-caf8-43f7-ad83-d2f475b4281a.png?tr=cm-pad_resize,w-750"
-                class="w-[300px] h-[380px] object-cover rounded-xl"
+                class="w-[300px] h-[380px] object-cover "
                 alt="Football">
 
             <button
@@ -354,7 +397,7 @@
         <!-- Card 3 -->
         <div class="min-w-[300px] relative">
             <img src="https://images-static.nykaa.com/uploads/fdec4323-d231-4769-965f-101da3f7c758.png?tr=cm-pad_resize,w-750"
-                class="w-[300px] h-[380px] object-cover rounded-xl"
+                class="w-[300px] h-[380px] object-cover "
                 alt="Basketball">
 
             <button
@@ -366,7 +409,7 @@
         <!-- Card 4 -->
         <div class="min-w-[300px] relative">
             <img src="https://images-static.nykaa.com/uploads/81a0ab9e-11e7-4293-a234-ef76fafa8878.png?tr=cm-pad_resize,w-750"
-                class="w-[300px] h-[380px] object-cover rounded-xl"
+                class="w-[300px] h-[380px] object-cover "
                 alt="Training">
 
             <button
@@ -378,7 +421,7 @@
         <!-- Card 5 -->
         <div class="min-w-[300px] relative">
             <img src="https://images-static.nykaa.com/uploads/818dc2e9-292e-4301-a770-860ba46a5fbe.png?tr=cm-pad_resize"
-                class="w-[300px] h-[380px] object-cover rounded-xl"
+                class="w-[300px] h-[380px] object-cover "
                 alt="Tennis">
 
             <button
@@ -391,26 +434,13 @@
 </section>
  
 
-    <!-- app -->
-     <section class="mt-15">
-        <div class="flex flex-row  justify-center bg-yellow-100">
-            <!-- <img src="https://images-static.nykaa.com/uploads/99731bee-cb3b-402b-8d09-946fcf479fce.png?tr=cm-pad_resize,w-1800" alt=""> -->
-             <div class="bg-white mt-3  mb-3 rounded-xl">
-                <img src="https://static.vecteezy.com/system/resources/previews/010/994/232/non_2x/nike-logo-black-clothes-design-icon-abstract-football-illustration-with-white-background-free-vector.jpg" alt="" width="90px" height="50px">
-             </div>
-             <h1 class="p-10 text-3xl font-bold">IT'S BETTER ON THE NIKE APP</h1>
-             <div class=" mt-5">
-                <img src="https://img.freepik.com/premium-vector/qr-code-vector-icon_389832-989.jpg?w=2000" alt=""  width="80px" >
-             </div>
-        </div>
-     </section><br>
 
     
     <!-- spotlight -->
-     <section mt-25>
-        <div class="text-center">
+    <br> <section mt-25 >
+        <div class="text-center p-10">
             <h1 class="font-bold text-4xl tracking-2">SPOTLIGHT</h1>
-            <h4 class="mb-15">Classic silhouettes an cutting-edge innovation to build your game from the ground up</h4><br><br>
+            <h4 class="mb-15">Classic silhouettes an cutting-edge innovation to build your game from the <br> ground up</h4><br><br>
             <div class="flex flex-row  justify-center">
                 <div >
                     <img src="https://images-static.nykaa.com/uploads/523fa7b3-4df1-48a9-a063-660c29b4f148.png?tr=cm-pad_resize,w-100" alt="">
@@ -472,12 +502,110 @@
 
     <!-- footer -->
      <footer>
-        <hr><br>
-        <div class="flex flex-row gap-8 ms-20 p-10">
-            <h4>@2026 Nike,Inc. All rights reserved</h4>
-            <h4>Terms of Use</h4>
+        <hr class="my-6 border-default sm:mx-auto lg:my-8 p-3" />
+        
+
+<footer class="bg-neutral-primary-soft">
+    <div class="mx-auto w-full max-w-screen-xl p-4 py-6 lg:py-8">
+        <div class="md:flex md:justify-between">
+          <div class="flex flex-row gap-10 sm:gap-35  ms-12">
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Resources</h2>
+                  <ul class="text-body  text-base">
+                      <li class="mb-4 text-sm text-gray-500">
+                          Find aStore
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                         Become a Member
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Running Shoe Finder
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Product Advice
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Nike Coaching
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Education Discounts
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Send Us Feedback
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Help</h2>
+                  <ul class="text-body  text-base">
+                      <li class="mb-4 text-sm text-gray-500">
+                          Get Help
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                         Order Status
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Delivery 
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Returns
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Payement Options
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Contact Us
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm font-semibold text-heading uppercase">Company</h2>
+                  <ul class="text-body  text-base">
+                      <li class="mb-4 text-sm text-gray-500">
+                          About Nike
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        News
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Careers
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Investors
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Sustainability
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500">
+                        Impact
+                      </li>
+                      <li class="mb-4 text-sm text-gray-500 ">
+                        Report a Concern
+                      </li>
+                  </ul>
+              </div>
+              <div>
+                  <h2 class="mb-6 text-sm text-gray-500  ml-35">Philippines</h2>
+            
+              </div>
+
+          </div>
+      </div>
+      
+      <div class="sm:flex  gap-8 text-sm text-gray-500 text-body  ml-9 pt-23">
+          <h4>© 2026 Nike,Inc. All rights reserved</h4>
+          <h4>Guides</h4>
+          <h4>Terms of Sale</h4>
+          <h4>Terms of Use</h4>
             <h4>Nike Privacy Policy</h4>
-            <h4>Store Claim Policy</h4>
+            <h4>Privacy Settings</h4>
+         
+      </div>
+    </div>
+</footer>
+
+        <div class="flex flex-row gap-8 ms-20 p-10">
+            
         </div>
      </footer>
 </body>
